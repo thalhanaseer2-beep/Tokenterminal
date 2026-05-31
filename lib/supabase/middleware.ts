@@ -44,8 +44,6 @@ export async function updateSession(request: NextRequest) {
   // Define restricted routes that require authentication
   const restrictedPaths = [
     '/submit',
-    '/studio',
-    '/data-room',
     '/dashboard',
     '/articles/submit',
   ]
